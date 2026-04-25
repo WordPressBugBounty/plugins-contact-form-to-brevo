@@ -5,7 +5,7 @@ Tags: brevo, email, form, contact form, subscribe
 Requires at least: 4.5.0
 Tested up to: 6.9.1
 Requires PHP: 5.6
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -81,3 +81,6 @@ https://help.brevo.com/hc/en-us/articles/209467485-Create-and-manage-your-API-ke
 = 1.1.0 =
 *Fixed extra field error
 *Compatibility check with latest wordpress 6.9.1
+
+= 1.1.1 =
+*Launched pro version

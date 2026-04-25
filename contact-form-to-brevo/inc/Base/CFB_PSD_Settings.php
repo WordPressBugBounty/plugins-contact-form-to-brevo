@@ -109,7 +109,7 @@ class CFB_PSD_Settings{
 				<span class="add-button table-contacts"><a href="javascript:void(0)" class="docopy-table-list button"><?php esc_html_e('Add List','contactform-to-brevo'); ?></a></span>
 		    </div>
 		    <em class="pro"><?php echo esc_html__("Available in Premium Version.","contactform-to-brevo"); ?>
-		    	<a href="https://www.linkedin.com/in/sagar-giri-5bb771130/" target="_blank"><?php esc_html_e('Get Pro Version','contactform-to-brevo'); ?></a>
+		    	<a href="https://prosoftdesigns.com/products/" target="_blank"><?php esc_html_e('Get Pro Version','contactform-to-brevo'); ?></a>
 		    </em>
 		    </p>
         </div><!--general Settings -->
@@ -235,7 +235,7 @@ class CFB_PSD_Settings{
 				    <div class="contacts-meta-section-wrapper">
 				    	<span class="add-button table-contacts"><a href="javascript:void(0)" class="docopy-table-contact button"><?php esc_html_e('Add Field','contactform-to-brevo'); ?></a></span>
 				    	<em class="pro"><?php echo esc_html__("Available in Premium Version.","contactform-to-brevo"); ?>
-				    		<a href="https://www.linkedin.com/in/sagar-giri-5bb771130/" target="_blank"><?php esc_html_e('Get Pro Version','contactform-to-brevo'); ?></a>
+				    		<a href="https://prosoftdesigns.com/products/" target="_blank"><?php esc_html_e('Get Pro Version','contactform-to-brevo'); ?></a>
 				    	</em>
 				    </div>
 			    </div>
@@ -245,7 +245,7 @@ class CFB_PSD_Settings{
 				    <div class="contacts-meta-section-wrapper">
 				    	<span class="add-button table-contacts"><a href="javascript:void(0)" class="docopy-table-contact button"><?php esc_html_e('Add Condition','contactform-to-brevo'); ?></a></span>
 				    	<em class="pro"><?php echo esc_html__("Available in Premium Version.","contactform-to-brevo"); ?>
-				    		<a href="https://www.linkedin.com/in/sagar-giri-5bb771130/" target="_blank"><?php esc_html_e('Get Pro Version','contactform-to-brevo'); ?></a>
+				    		<a href="https://prosoftdesigns.com/products/" target="_blank"><?php esc_html_e('Get Pro Version','contactform-to-brevo'); ?></a>
 				    	</em>
 				    </div>
 			    </div>
@@ -274,7 +274,7 @@ class CFB_PSD_Settings{
 					
 
         		</ul>
-        		<a href="https://www.linkedin.com/in/sagar-giri-5bb771130/" class="button-secondary" target="_blank">
+        		<a href="https://prosoftdesigns.com/products/" class="button-secondary" target="_blank">
         			<?php esc_html_e('Get Pro Version','contactform-to-brevo'); ?>
         		</a>
         	</div>

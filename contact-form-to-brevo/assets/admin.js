@@ -12,4 +12,15 @@ jQuery(document).ready(function($) {
         $("." + dispstyle + "").fadeIn();
     });
 
+    function cfbDismissNotice() {
+        $("#cfb-psd-pro-notice").fadeOut(300);
+        $.post(ajaxurl, {
+            action: "cfb_psd_dismiss_pro_notice",
+            nonce: "' . wp_create_nonce( 'cfb_psd_dismiss_nonce' ) . '"
+        });
+    }
+    $(document).on("click", "#cfb-psd-pro-notice .cfb-notice-close, #cfb-psd-pro-notice .cfb-notice-dismiss-text", function(){
+        cfbDismissNotice();
+    });
+
 });

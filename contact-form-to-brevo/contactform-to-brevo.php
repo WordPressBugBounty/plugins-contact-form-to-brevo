@@ -5,7 +5,7 @@
  * Author: Sagar Giri
  * Plugin URI: https://wordpress.org/plugins/contactform-to-brevo
  * Author URI: https://www.linkedin.com/in/sagar-giri-5bb771130/
- * Version: 1.1.0
+ * Version: 1.1.1
  * Tested up to: 6.9.1
  * Text Domain: contactform-to-brevo
  * Domain Path: /languages/
